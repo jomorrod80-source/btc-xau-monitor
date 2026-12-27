@@ -1,15 +1,15 @@
 {
-  "entry_price": null,
-  "entry_time": null,
-  "exit_due_at": null,
-  "issue_number": null,
+  "entry_price": 3647.37,
+  "entry_time": 1798383847,
+  "exit_due_at": 1798401847,
+  "issue_number": 9,
   "last_error": "'data'",
-  "last_hour_key": 1798354800,
+  "last_hour_key": 1798383600,
   "pending_expires_at": 1798390800,
   "pending_level": 3647.37,
   "setup_time": 1798354800,
-  "status": "PENDING",
-  "stop_loss": null,
-  "tp1": null,
-  "tp2": null
+  "status": "OPEN",
+  "stop_loss": 3643.5256842105264,
+  "tp1": 3651.2143157894734,
+  "tp2": 3655.058631578947
 }
